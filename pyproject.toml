@@ -1,0 +1,8 @@
+[project]
+name = "sigma-lint"
+version = "0.1.0"
+description = "Dependency-free structural linter for Sigma-like JSON rules"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["."]

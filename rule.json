@@ -1,0 +1,12 @@
+{
+  "title": "Suspicious PowerShell download",
+  "id": "d2c80b6e-8f72-4e6e-9ec2-0f1f6f4c20c5",
+  "status": "experimental",
+  "description": "Detects a PowerShell process with download-related arguments.",
+  "level": "medium",
+  "logsource": {"product": "windows", "service": "sysmon"},
+  "detection": {
+    "selection": {"Image|endswith": "\\powershell.exe", "CommandLine|contains": ["DownloadString", "Invoke-WebRequest"]},
+    "condition": "selection"
+  }
+}
